@@ -1,22 +1,72 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
-  <head>
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Mi primera página web">
-    <title>Mi Primera Página Web</title>
-    <link rel="stylesheet" href="styles.css">
-  </head>
-  <body>
-    <main class="card">
-      <p class="eyebrow">UNETI</p>
-      <h1>Mi primera página web</h1>
-      <p class="intro">
-        Bienvenido a mi primer proyecto publicado en GitHub Pages.
-      </p>
-      <a class="button" href="https://github.com/realshirodev/miprimerapaginawebuneti">
-        Ver repositorio
-      </a>
+    <title>Mi Bitácora Web — HTML5</title>
+</head>
+<body style="margin: 0; font-family: Arial, Helvetica, sans-serif; background-color: #0f172a; color: #e2e8f0; line-height: 1.6;">
+
+    <header style="background-color: #1e293b; padding: 28px 20px; text-align: center; border-bottom: 3px solid #38bdf8;">
+        <h1 style="margin: 0; color: #f8fafc;">Bitácora de Desarrollo</h1>
+        <p style="margin: 8px 0 0; color: #94a3b8;">Registro de avances, pruebas y aprendizajes con HTML5</p>
+    </header>
+
+    <nav style="background-color: #111827; padding: 12px 20px; text-align: center;">
+        <ul style="list-style: none; margin: 0; padding: 0; display: inline-flex; gap: 20px; flex-wrap: wrap;">
+            <li><a href="#acerca" style="color: #38bdf8; text-decoration: none;">Acerca de</a></li>
+            <li><a href="#entradas" style="color: #38bdf8; text-decoration: none;">Entradas</a></li>
+            <li><a href="#proximos-pasos" style="color: #38bdf8; text-decoration: none;">Próximos Pasos</a></li>
+            <li><a href="https://developer.mozilla.org/es/" target="_blank" rel="noopener noreferrer" style="color: #93c5fd; text-decoration: none;">MDN Web Docs</a></li>
+            <li><a href="https://www.w3schools.com" target="_blank" rel="noopener noreferrer" style="color: #93c5fd; text-decoration: none;">W3Schools</a></li>
+        </ul>
+    </nav>
+
+    <main style="max-width: 880px; margin: 32px auto; padding: 0 20px;">
+
+        <section id="acerca" style="background-color: #1e293b; padding: 24px; border-radius: 10px; margin-bottom: 24px;">
+            <h2 style="margin-top: 0; color: #38bdf8;">Acerca de esta Bitácora</h2>
+            <p>Hola, soy <strong>David Beltrán</strong>. En esta página documento el avance de mi primer proyecto web utilizando exclusivamente etiquetas semánticas de HTML5 y estilos inline para estructurar el contenido.</p>
+            <figure style="margin: 16px 0 0;">
+                <img src="ruta/a/tu/imagen.jpg" alt="Espacio de trabajo y código HTML5" style="max-width: 100%; height: auto; border-radius: 8px; border: 1px solid #334155;">
+                <figcaption style="font-size: 0.9rem; color: #94a3b8; margin-top: 6px;">Figura 1: Vista del proyecto en desarrollo.</figcaption>
+            </figure>
+        </section>
+
+        <section id="entradas" style="margin-bottom: 24px;">
+            <h2 style="color: #38bdf8;">Entradas Recientes</h2>
+
+            <article style="background-color: #1e293b; padding: 20px; border-radius: 10px; margin-bottom: 16px; border-left: 4px solid #38bdf8;">
+                <h3 style="margin-top: 0;">Entrada #01 — Configuración del entorno</h3>
+                <p style="font-size: 0.85rem; color: #94a3b8; margin-top: -8px;">Fecha: <time datetime="2026-12-26">26 de diciembre de 2026</time></p>
+                <p>Creé el archivo base <code>miPrimeraPagina.html</code> en el editor de texto, definí el <code>&lt;!DOCTYPE html&gt;</code>, la codificación UTF-8 y la estructura inicial con <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code> y <code>&lt;footer&gt;</code>.</p>
+            </article>
+
+            <article style="background-color: #1e293b; padding: 20px; border-radius: 10px; border-left: 4px solid #818cf8;">
+                <h3 style="margin-top: 0;">Entrada #02 — Contenido y multimedia</h3>
+                <p style="font-size: 0.85rem; color: #94a3b8; margin-top: -8px;">Fecha: <time datetime="2026-12-26">26 de diciembre de 2026</time></p>
+                <p>Añadí listas, enlaces de referencia y un bloque de video opcional para probar etiquetas multimedia nativas de HTML5:</p>
+                <video controls style="width: 100%; max-height: 360px; border-radius: 8px; margin-top: 10px;">
+                    <source src="ruta/a/tu/video.mp4" type="video/mp4">
+                    Tu navegador no soporta la etiqueta de video.
+                </video>
+            </article>
+        </section>
+
+        <section id="proximos-pasos" style="background-color: #1e293b; padding: 24px; border-radius: 10px;">
+            <h2 style="margin-top: 0; color: #38bdf8;">Próximos Pasos</h2>
+            <ol>
+                <li>Reemplazar la ruta de la imagen y el video por archivos reales dentro de la carpeta del proyecto.</li>
+                <li>Separar los estilos inline hacia una hoja de estilos externa (<code>styles.css</code>).</li>
+                <li>Agregar interactividad básica con JavaScript para filtrar entradas de la bitácora.</li>
+            </ol>
+        </section>
+
     </main>
-  </body>
+
+    <footer style="background-color: #111827; color: #94a3b8; text-align: center; padding: 20px; margin-top: 32px; border-top: 1px solid #334155;">
+        <p style="margin: 0;">Contacto: <a href="mailto:miemail@example.com" style="color: #38bdf8; text-decoration: none;">miemail@example.com</a></p>
+    </footer>
+
+</body>
 </html>
