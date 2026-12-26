@@ -1,72 +1,108 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi Bitácora Web — HTML5</title>
+    <title>ShiroDev — Programación de Videojuegos y Tecnología</title>
 </head>
-<body style="margin: 0; font-family: Arial, Helvetica, sans-serif; background-color: #0f172a; color: #e2e8f0; line-height: 1.6;">
 
-    <header style="background-color: #1e293b; padding: 28px 20px; text-align: center; border-bottom: 3px solid #38bdf8;">
-        <h1 style="margin: 0; color: #f8fafc;">Bitácora de Desarrollo</h1>
-        <p style="margin: 8px 0 0; color: #94a3b8;">Registro de avances, pruebas y aprendizajes con HTML5</p>
+<body
+    style="margin: 0; font-family: 'Segoe UI', Tahoma, sans-serif; background-color: #0e1116; color: #e6edf3; line-height: 1.6;">
+
+    <header style="background-color: #161b22; padding: 28px 20px; border-bottom: 3px solid #2f81f7;">
+        <div style="max-width: 920px; margin: 0 auto;">
+            <h1 style="margin: 0; font-size: 1.9rem; color: #f0f6fc;">ShiroDev</h1>
+            <p style="margin: 6px 0 0; color: #8b949e;">Programación de videojuegos, tecnologías, tips y notas de
+                arquitectura.</p>
+        </div>
     </header>
 
-    <nav style="background-color: #111827; padding: 12px 20px; text-align: center;">
-        <ul style="list-style: none; margin: 0; padding: 0; display: inline-flex; gap: 20px; flex-wrap: wrap;">
-            <li><a href="#acerca" style="color: #38bdf8; text-decoration: none;">Acerca de</a></li>
-            <li><a href="#entradas" style="color: #38bdf8; text-decoration: none;">Entradas</a></li>
-            <li><a href="#proximos-pasos" style="color: #38bdf8; text-decoration: none;">Próximos Pasos</a></li>
-            <li><a href="https://developer.mozilla.org/es/" target="_blank" rel="noopener noreferrer" style="color: #93c5fd; text-decoration: none;">MDN Web Docs</a></li>
-            <li><a href="https://www.w3schools.com" target="_blank" rel="noopener noreferrer" style="color: #93c5fd; text-decoration: none;">W3Schools</a></li>
+    <nav style="background-color: #11151c; padding: 12px 20px; border-bottom: 1px solid #30363d;">
+        <ul
+            style="list-style: none; margin: 0 auto; padding: 0; max-width: 920px; display: flex; gap: 20px; flex-wrap: wrap;">
+            <li><a href="#notas" style="color: #58a6ff; text-decoration: none;">Notas</a></li>
+            <li><a href="#stack" style="color: #58a6ff; text-decoration: none;">Enfoque técnico</a></li>
+            <li><a href="#canal" style="color: #58a6ff; text-decoration: none;">Canal</a></li>
+            <li><a href="https://www.youtube.com/@shiro_dev" target="_blank" rel="noopener noreferrer"
+                    style="color: #79c0ff; text-decoration: none;">YouTube @shiro_dev</a></li>
         </ul>
     </nav>
 
-    <main style="max-width: 880px; margin: 32px auto; padding: 0 20px;">
+    <main style="max-width: 920px; margin: 28px auto; padding: 0 20px;">
 
-        <section id="acerca" style="background-color: #1e293b; padding: 24px; border-radius: 10px; margin-bottom: 24px;">
-            <h2 style="margin-top: 0; color: #38bdf8;">Acerca de esta Bitácora</h2>
-            <p>Hola, soy <strong>David Beltrán</strong>. En esta página documento el avance de mi primer proyecto web utilizando exclusivamente etiquetas semánticas de HTML5 y estilos inline para estructurar el contenido.</p>
-            <figure style="margin: 16px 0 0;">
-                <img src="ruta/a/tu/imagen.jpg" alt="Espacio de trabajo y código HTML5" style="max-width: 100%; height: auto; border-radius: 8px; border: 1px solid #334155;">
-                <figcaption style="font-size: 0.9rem; color: #94a3b8; margin-top: 6px;">Figura 1: Vista del proyecto en desarrollo.</figcaption>
-            </figure>
-        </section>
+        <section id="notas">
+            <h2 style="margin: 0 0 16px; color: #79c0ff; font-size: 1.3rem;">Publicaciones</h2>
 
-        <section id="entradas" style="margin-bottom: 24px;">
-            <h2 style="color: #38bdf8;">Entradas Recientes</h2>
-
-            <article style="background-color: #1e293b; padding: 20px; border-radius: 10px; margin-bottom: 16px; border-left: 4px solid #38bdf8;">
-                <h3 style="margin-top: 0;">Entrada #01 — Configuración del entorno</h3>
-                <p style="font-size: 0.85rem; color: #94a3b8; margin-top: -8px;">Fecha: <time datetime="2026-12-26">26 de diciembre de 2026</time></p>
-                <p>Creé el archivo base <code>miPrimeraPagina.html</code> en el editor de texto, definí el <code>&lt;!DOCTYPE html&gt;</code>, la codificación UTF-8 y la estructura inicial con <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code> y <code>&lt;footer&gt;</code>.</p>
+            <article
+                style="background-color: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 20px; margin-bottom: 18px;">
+                <h3 style="margin: 0 0 8px;">Máquinas de estados desacopladas en gameplay</h3>
+                <p style="margin: 0 0 14px; color: #c9d1d9;">Separación de transiciones, entradas y lógica de combate
+                    para evitar scripts rígidos en escenas grandes.</p>
+                <figure style="margin: 0;">
+                    <svg viewBox="0 0 800 320" role="img" aria-label="Esquema de máquina de estados"
+                        style="width: 100%; height: auto; border-radius: 6px; background: #0d1117; border: 1px solid #30363d; display: block;">
+                        <rect x="40" y="110" width="180" height="90" rx="8" fill="#161b22" stroke="#58a6ff"
+                            stroke-width="2" />
+                        <text x="130" y="162" fill="#f0f6fc" font-size="20" text-anchor="middle"
+                            font-family="sans-serif">Idle</text>
+                        <line x1="220" y1="155" x2="310" y2="155" stroke="#8b949e" stroke-width="2" />
+                        <polygon points="310,155 298,148 298,162" fill="#8b949e" />
+                        <rect x="310" y="110" width="180" height="90" rx="8" fill="#161b22" stroke="#2f81f7"
+                            stroke-width="2" />
+                        <text x="400" y="162" fill="#f0f6fc" font-size="20" text-anchor="middle"
+                            font-family="sans-serif">Move</text>
+                        <line x1="490" y1="155" x2="580" y2="155" stroke="#8b949e" stroke-width="2" />
+                        <polygon points="580,155 568,148 568,162" fill="#8b949e" />
+                        <rect x="580" y="110" width="180" height="90" rx="8" fill="#161b22" stroke="#79c0ff"
+                            stroke-width="2" />
+                        <text x="670" y="162" fill="#f0f6fc" font-size="20" text-anchor="middle"
+                            font-family="sans-serif">Attack</text>
+                    </svg>
+                    <figcaption style="font-size: 0.85rem; color: #8b949e; margin-top: 6px;">Flujo base de estados sin
+                        acoplar al nodo visual.</figcaption>
+                </figure>
             </article>
 
-            <article style="background-color: #1e293b; padding: 20px; border-radius: 10px; border-left: 4px solid #818cf8;">
-                <h3 style="margin-top: 0;">Entrada #02 — Contenido y multimedia</h3>
-                <p style="font-size: 0.85rem; color: #94a3b8; margin-top: -8px;">Fecha: <time datetime="2026-12-26">26 de diciembre de 2026</time></p>
-                <p>Añadí listas, enlaces de referencia y un bloque de video opcional para probar etiquetas multimedia nativas de HTML5:</p>
-                <video controls style="width: 100%; max-height: 360px; border-radius: 8px; margin-top: 10px;">
-                    <source src="ruta/a/tu/video.mp4" type="video/mp4">
-                    Tu navegador no soporta la etiqueta de video.
-                </video>
+            <article
+                style="background-color: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 20px; margin-bottom: 18px;">
+                <h3 style="margin: 0 0 8px;">Integración de herramientas MCP en flujos de dev</h3>
+                <p style="margin: 0; color: #c9d1d9;">Automatización de inspección y tareas repetitivas alrededor del
+                    motor sin perder control del código fuente.</p>
             </article>
         </section>
 
-        <section id="proximos-pasos" style="background-color: #1e293b; padding: 24px; border-radius: 10px;">
-            <h2 style="margin-top: 0; color: #38bdf8;">Próximos Pasos</h2>
-            <ol>
-                <li>Reemplazar la ruta de la imagen y el video por archivos reales dentro de la carpeta del proyecto.</li>
-                <li>Separar los estilos inline hacia una hoja de estilos externa (<code>styles.css</code>).</li>
-                <li>Agregar interactividad básica con JavaScript para filtrar entradas de la bitácora.</li>
+        <section id="stack"
+            style="background-color: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 20px; margin-bottom: 18px;">
+            <h2 style="margin: 0 0 10px; color: #79c0ff; font-size: 1.3rem;">Prioridades de ingeniería</h2>
+            <ol style="margin: 0; padding-left: 20px; color: #c9d1d9;">
+                <li>Determinismo y legibilidad en loops críticos.</li>
+                <li>Diagnóstico rápido de cuellos de botella en CPU/memoria.</li>
+                <li>Herramientas pequeñas que ahorren horas de edición.</li>
             </ol>
+        </section>
+
+        <section id="canal"
+            style="background-color: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 20px;">
+            <h2 style="margin: 0 0 10px; color: #79c0ff; font-size: 1.3rem;">Videos y cobertura</h2>
+            <p style="margin: 0 0 14px; color: #c9d1d9;">Los episodios y clips completos se publican directamente en el
+                canal para evitar bloqueos de inserción externa.</p>
+            <ul style="margin: 0; padding-left: 20px; color: #c9d1d9;">
+                <li><a href="https://www.youtube.com/@shiro_dev" target="_blank" rel="noopener noreferrer"
+                        style="color: #58a6ff;">Abrir canal @shiro_dev en YouTube</a></li>
+                <li><a href="https://www.youtube.com/@shiro_dev/videos" target="_blank" rel="noopener noreferrer"
+                        style="color: #58a6ff;">Ver listado de videos</a></li>
+            </ul>
         </section>
 
     </main>
 
-    <footer style="background-color: #111827; color: #94a3b8; text-align: center; padding: 20px; margin-top: 32px; border-top: 1px solid #334155;">
-        <p style="margin: 0;">Contacto: <a href="mailto:miemail@example.com" style="color: #38bdf8; text-decoration: none;">miemail@example.com</a></p>
+    <footer
+        style="background-color: #161b22; border-top: 1px solid #30363d; padding: 18px 20px; text-align: center; color: #8b949e;">
+        <p style="margin: 0;">ShiroDev · <a href="https://www.youtube.com/@shiro_dev" target="_blank"
+                rel="noopener noreferrer" style="color: #58a6ff; text-decoration: none;">youtube.com/@shiro_dev</a></p>
     </footer>
 
 </body>
+
 </html>
